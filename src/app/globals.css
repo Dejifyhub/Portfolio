@@ -517,6 +517,10 @@ body.has-custom-cursor .custom-cursor { display: block; }
 .carousel-card-footer .tags { flex-wrap: nowrap; min-width: 0; gap: 5px; margin: 0; overflow: hidden; }
 .carousel-card-footer .tag { flex: 0 0 auto; padding: 5px 7px; font-size: .62rem; }
 .stack-placeholder { overflow: hidden; color: #777588; font-size: .64rem; text-overflow: ellipsis; white-space: nowrap; }
+.project-card-actions { display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
+.project-card-actions .project-link { white-space: nowrap; }
+.carousel-card-footer.has-live-link { align-items: flex-start; flex-direction: column; }
+.carousel-card-footer.has-live-link .project-card-actions { width: 100%; justify-content: space-between; }
 .preview-grid {
   position: absolute;
   inset: 0;

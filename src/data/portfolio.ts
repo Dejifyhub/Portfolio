@@ -43,6 +43,7 @@ export const projects: Project[] = [
     functionality: [],
     previewStyle: "streaming",
     featured: true,
+    liveUrl: "https://hubfyflix.netlify.app",
     accent: "#6d5dfc",
   },
   {

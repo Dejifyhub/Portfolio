@@ -102,7 +102,7 @@ async function ProjectDetails({ params }: PageProps) {
 
           <div className="detail-actions">
             {project.liveUrl ? (
-              <a className="primary-button" href={project.liveUrl} target="_blank" rel="noreferrer">Live demonstration <ArrowUpRight size={16} /></a>
+              <a className="primary-button" href={project.liveUrl} target="_blank" rel="noopener noreferrer" aria-label={`View live project: ${project.name} (opens in a new tab)`}>View Live Project <ArrowUpRight size={16} /></a>
             ) : (
               <span className="detail-unavailable">Live demonstration — not supplied</span>
             )}

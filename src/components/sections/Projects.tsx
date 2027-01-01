@@ -97,7 +97,7 @@ function ProjectCard({
           </div>
           <h3>{project.name}</h3>
           <p>{project.shortDescription}</p>
-          <div className="carousel-card-footer">
+          <div className={`carousel-card-footer${project.liveUrl ? " has-live-link" : ""}`}>
             <div className="tags" aria-label="Technology stack">
               {project.technologies.length > 0
                 ? project.technologies.slice(0, 3).map((technology) => (
@@ -108,14 +108,28 @@ function ProjectCard({
                 <span className="tag">+{project.technologies.length - 3}</span>
               )}
             </div>
-            <Link
-              className="project-link"
-              href={`/projects/${project.slug}`}
-              tabIndex={isActive ? 0 : -1}
-              aria-label={`View project: ${project.name}`}
-            >
-              View project <ArrowUpRight size={16} />
-            </Link>
+            <div className="project-card-actions">
+              <Link
+                className="project-link"
+                href={`/projects/${project.slug}`}
+                tabIndex={isActive ? 0 : -1}
+                aria-label={`View ${project.liveUrl ? "project details" : "project"}: ${project.name}`}
+              >
+                {project.liveUrl ? "Project details" : "View project"} <ArrowUpRight size={16} />
+              </Link>
+              {project.liveUrl && (
+                <a
+                  className="project-link"
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabIndex={isActive ? 0 : -1}
+                  aria-label={`View live project: ${project.name} (opens in a new tab)`}
+                >
+                  View Live Project <ArrowUpRight size={16} />
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </div>
