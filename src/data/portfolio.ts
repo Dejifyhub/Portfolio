@@ -114,6 +114,7 @@ export const projects: Project[] = [
     functionality: [],
     previewStyle: "shopping",
     featured: true,
+    liveUrl: "https://khallyphone.netlify.app",
     accent: "#c56f43",
   },
   {
